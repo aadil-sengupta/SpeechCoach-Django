@@ -1,0 +1,1 @@
+Speech Coach helps aspiring influencers improve their public speaking skills and confidence through personalized feedback and practice.
